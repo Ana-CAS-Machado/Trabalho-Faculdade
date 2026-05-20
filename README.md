@@ -119,7 +119,7 @@ Como o sistema possui várias telas e poderá evoluir para funcionalidades com b
 - Protótipo no Figma: **[LINK DO FIGMA](https://www.figma.com/design/TQPN8YgGvek4oCDnpZYRTu/facul?node-id=3315-2&p=f&t=MKRnTnP8Yjt3I1SG-0)**
 - Deploy na Vercel: **[LINK DA VERCEL](https://projeto-integrador-engsof.vercel.app/)**
 - Repositório no GitHub: **[LINK DO GITHUB](https://github.com/Ana-CAS-Machado/Projeto_integrador_ENGSOF.git)**
-- Artigo SN: **[INSERIR LINK OU CAMINHO DO ARQUIVO]**
+- Artigo SN: **[LINK DO ARQUIVO](https://1drv.ms/w/c/37a6bd8126428905/IQBKFeDM3SU5SoNoSPiSvS8eARoXfjs5WncQ62we3Z218UQ?e=jo3uw6)**
 - Banner CONTEEX: **[INSERIR LINK OU CAMINHO DO ARQUIVO]**
 
 ## Documentação acadêmica
