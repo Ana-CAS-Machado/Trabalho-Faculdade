@@ -1,8 +1,8 @@
-type ButtonProps = {
-  children: React.ReactNode;
-  type?: "button" | "submit";
+import type { ButtonHTMLAttributes, ReactNode } from "react";
+
+type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
+  children: ReactNode;
   variant?: "primary" | "secondary";
-  className?: string;
 };
 
 export default function Button({
@@ -10,6 +10,7 @@ export default function Button({
   type = "button",
   variant = "primary",
   className = "",
+  ...buttonProps
 }: ButtonProps) {
   const variants = {
     primary:
@@ -19,7 +20,11 @@ export default function Button({
   };
 
   return (
-    <button type={type} className={`flex h-14 gap-2 w-full items-center justify-center rounded-full px-8! text-lg font-semibold transition hover:-translate-y-0.5 ${variants[variant]} ${className}`} >
+    <button
+      type={type}
+      className={`flex h-14 w-full items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold transition hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-60 ${variants[variant]} ${className}`}
+      {...buttonProps}
+    >
       {children}
     </button>
   );
