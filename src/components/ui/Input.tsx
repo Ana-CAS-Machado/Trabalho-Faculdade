@@ -1,21 +1,40 @@
-type InputProps = {
+import type { InputHTMLAttributes } from "react";
+
+type InputProps = InputHTMLAttributes<HTMLInputElement> & {
   label: string;
-  type?: string;
-  placeholder: string;
-  autoComplete?: string;
+  error?: string;
 };
 
 export default function Input({
   label,
-  type = "text",
-  placeholder,
-  autoComplete,
+  error,
+  id,
+  name,
+  className = "",
+  ...inputProps
 }: InputProps) {
-  return (
-    <label className="flex flex-col gap-2">
-      <span className="text-base text-[#010101]">{label}</span>
+  const inputId = id ?? name;
 
-      <input type={type} placeholder={placeholder} autoComplete={autoComplete} className="h-12 rounded-lg border border-[#d9d9d9] bg-white px-4 text-sm text-[#010101] outline-none transition placeholder:text-[#9a9a9a] focus:border-[#67912F] focus:ring-4 focus:ring-[#A9BE71]/20"/>
+  return (
+    <label htmlFor={inputId} className="flex flex-col gap-2">
+      <span className="text-base text-foreground">{label}</span>
+
+      <input
+        id={inputId}
+        name={name}
+        className={`h-12 rounded-lg border bg-(--white) px-4 text-sm text-foreground outline-none transition placeholder:text-(--text-secondary) focus:ring-2 ${
+          error
+            ? "border-(--error) ffocus:border-(--error) focus:ring-(--error-background)"
+            : "border-(--border) focus:border-(--green-200) focus:ring-(--green-50)"
+        } ${className}`}
+        {...inputProps}
+      />
+
+      {error && (
+        <span className="text-sm text-(--error)">
+          {error}
+        </span>
+      )}
     </label>
   );
 }

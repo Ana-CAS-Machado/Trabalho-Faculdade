@@ -28,6 +28,9 @@
     --links:          #009DFF;
     --text-muted: var(--background);
 
+    --border: #D9D9D9;
+    --error: #B42318;
+    --error-background: #FEF3F2;
 
 }
 
