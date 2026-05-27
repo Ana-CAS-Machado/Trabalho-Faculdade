@@ -13,7 +13,7 @@ export default function RecruiterLoginInfo() {
         <Image src="/assets/logo-pre-ecologica.svg" alt="Logo pré ECOLógica Consultoria" width={120} height={120} priority className="my-5! h-auto w-28"/>
       </div>
       <p className="text-base text-foreground">Painel do</p>
-      <h1 className="mt-2! text-5xl font-medium leading-none text-(--blue-400) sm:text-6xl">recrutador</h1>
+      <h1 className="mt-2! text-5xl font-medium leading-none text-(--blue-400) sm:text-6xl">Recrutador</h1>
       <div className="mt-3 h-1 w-24 rounded-full bg-(--green-200)"/>
       <p className="my-4! text-base leading-5 text-foreground">Gerencie vagas, acompanhe candidatos e tome decisões com mais agilidade e eficiência.</p>
       <div className="mt-8 flex w-full flex-col gap-3">
