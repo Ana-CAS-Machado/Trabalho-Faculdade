@@ -2,6 +2,18 @@ import type { DemoUser } from "@/types/demo-user";
 
 export const demoUsers: DemoUser[] = [
   {
+    id: "candidate-presentation",
+    name: "Apresentação do Projeto",
+    email: "apresentacao@pre-ecologica.example",
+    password: "Apresentacao@123",
+    role: "candidate",
+    destination: "/candidato/curriculo",
+    phase: "curriculum",
+    vacancy: "Consultor Químico",
+    testScore: 78,
+    accessMode: "presentation",
+  },
+  {
     id: "candidate-001",
     name: "Ana Souza",
     email: "ana.souza@pre-ecologica.example",
