@@ -32,6 +32,17 @@
     --error: #B42318;
     --error-background: #FEF3F2;
 
+    /* dashboard */
+    --border: #E4E4E4;
+    --success: #3D6F2B;
+    --success-soft: #EAF2DA;
+    --danger: #C9473B;
+    --danger-soft: #FCE5E1;
+    --info: #3565C4;
+    --info-soft: #E7EEFC;
+    --warning: #A36B06;
+    --warning-soft: #FFF0D0;
+
 }
 
 @theme inline {
